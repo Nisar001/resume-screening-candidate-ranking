@@ -1,0 +1,436 @@
+================================================================================
+                          JOB DESCRIPTION
+                    FULL STACK DEVELOPER (FRESHER)
+================================================================================
+
+POSITION DETAILS
+================================================================================
+Job Title:                Full Stack Developer (Fresher/Entry-Level)
+Position Type:            Full-Time
+Experience Required:      0-1 years (Fresh Graduates Welcome)
+Location:                 Remote / On-Site (Flexible)
+Salary Range:             ₹3,00,000 - ₹5,00,000 per annum (India)
+                          $35,000 - $55,000 per annum (International)
+Department:               Engineering / Technology
+Reporting To:             Senior Developer / Tech Lead
+
+================================================================================
+COMPANY OVERVIEW
+================================================================================
+We are a forward-thinking technology company dedicated to building innovative 
+solutions that solve real-world problems. Our mission is to create products that 
+make a meaningful impact while fostering a collaborative and inclusive work 
+environment. We believe in investing in talent, especially fresh graduates who 
+bring enthusiasm, fresh perspectives, and a drive to learn and grow.
+
+Our engineering team is passionate about clean code, scalability, and continuous 
+improvement. We work with modern technologies and follow industry best practices 
+to deliver high-quality products.
+
+================================================================================
+ABOUT THE ROLE
+================================================================================
+We are looking for enthusiastic and talented Full Stack Developers to join our 
+growing engineering team. This is an excellent opportunity for fresh graduates 
+to kickstart their career in software development while working on real projects 
+that matter.
+
+As a Full Stack Developer, you will be responsible for developing, testing, and 
+maintaining both frontend and backend components of our web applications. You will 
+work in a collaborative environment alongside experienced developers who will 
+mentor you and help you grow professionally.
+
+This role offers hands-on experience with modern web technologies, exposure to 
+the complete software development lifecycle, and the opportunity to contribute to 
+meaningful projects from day one.
+
+================================================================================
+KEY RESPONSIBILITIES
+================================================================================
+
+FRONTEND DEVELOPMENT (50%):
+  • Develop responsive user interfaces using HTML5, CSS3, and JavaScript
+  • Build interactive components using React.js or similar frameworks
+  • Implement state management using Redux, Context API, or similar solutions
+  • Ensure cross-browser compatibility and mobile responsiveness
+  • Collaborate with UI/UX designers to implement design mockups accurately
+  • Write clean, maintainable, and well-documented frontend code
+  • Optimize frontend performance and load times
+  • Conduct unit testing and ensure code quality standards
+
+BACKEND DEVELOPMENT (50%):
+  • Develop RESTful APIs using Python (FastAPI, Django) or Node.js (Express)
+  • Design and implement database schemas (SQL/NoSQL)
+  • Write server-side business logic and core application features
+  • Implement authentication and authorization mechanisms
+  • Optimize database queries and ensure data integrity
+  • Handle server-side caching and performance optimization
+  • Write backend unit and integration tests
+  • Deploy and maintain backend services on cloud platforms
+
+GENERAL RESPONSIBILITIES:
+  • Participate in code reviews and provide constructive feedback
+  • Debug and troubleshoot issues across the full stack
+  • Document code and maintain technical documentation
+  • Assist in version control (Git) workflows
+  • Collaborate with team members and stakeholders
+  • Continuously learn and stay updated with new technologies
+  • Participate in knowledge-sharing sessions and team discussions
+  • Follow coding standards and best practices
+  • Contribute to improving development processes and workflows
+
+================================================================================
+REQUIRED SKILLS & QUALIFICATIONS
+================================================================================
+
+EDUCATIONAL QUALIFICATION:
+  • Bachelor's degree in Computer Science, Information Technology, or related field
+  • OR equivalent practical experience / bootcamp certification
+  • Strong foundation in Data Structures and Algorithms
+  • Understanding of Object-Oriented Programming (OOP) concepts
+
+TECHNICAL SKILLS (MANDATORY):
+  • Proficiency in at least one programming language:
+    - Python, JavaScript, or Java
+  • Good understanding of HTML5, CSS3, and JavaScript fundamentals
+  • Basic knowledge of databases (SQL and/or NoSQL)
+  • Familiarity with version control systems (Git)
+  • Understanding of HTTP/HTTPS and REST API concepts
+  • Basic knowledge of Web Development fundamentals
+
+FRONTEND TECHNOLOGIES:
+  • React.js or Vue.js (foundational understanding)
+  • CSS preprocessors (SASS/LESS)
+  • JavaScript ES6+ features
+  • DOM manipulation and manipulation libraries
+
+BACKEND TECHNOLOGIES (ANY ONE):
+  • Python: Django or FastAPI
+  • Node.js: Express or similar frameworks
+  • Java: Spring Boot
+  • OR any similar backend framework
+
+DATABASE KNOWLEDGE:
+  • Relational Databases: MySQL, PostgreSQL
+  • NoSQL: MongoDB, Firebase
+  • Understanding of CRUD operations
+  • Basic SQL query writing
+
+DEVOPS & DEPLOYMENT (BASIC):
+  • Basic understanding of Docker containers
+  • Familiarity with cloud platforms (AWS, Google Cloud, Azure)
+  • Understanding of CI/CD concepts
+  • Linux/Unix command line basics
+
+SOFT SKILLS:
+  • Strong problem-solving and analytical skills
+  • Excellent communication and interpersonal skills
+  • Ability to work in a team environment
+  • Self-motivated and eager to learn
+  • Time management and organizational skills
+  • Attention to detail and commitment to quality
+  • Ability to handle feedback constructively
+
+================================================================================
+PREFERRED QUALIFICATIONS
+================================================================================
+  • Portfolio or GitHub profile with projects/contributions
+  • Experience with TypeScript for type-safe development
+  • Knowledge of testing frameworks (Jest, Pytest, etc.)
+  • Experience with Webpack, Vite, or other build tools
+  • Familiarity with AWS or GCP services
+  • Knowledge of GraphQL
+  • Experience with containerization (Docker, Kubernetes)
+  • Contributions to open-source projects
+  • Experience with Agile/Scrum methodology
+  • Understanding of microservices architecture
+  • Knowledge of Message Queues (RabbitMQ, Kafka, Redis)
+  • RESTful API design experience
+  • Basic understanding of System Design concepts
+
+================================================================================
+TECH STACK (OUR PRIMARY STACK)
+================================================================================
+
+FRONTEND:
+  • React.js 18+
+  • TypeScript
+  • Tailwind CSS / Material-UI
+  • Redux Toolkit
+  • Axios / React Query
+  • Jest for testing
+
+BACKEND:
+  • Python 3.11+
+  • FastAPI / Django
+  • SQLAlchemy ORM
+  • PostgreSQL / MongoDB
+  • Redis for caching
+  • Celery for async tasks
+  • JWT authentication
+
+INFRASTRUCTURE & TOOLS:
+  • Docker & Docker Compose
+  • AWS (EC2, S3, RDS)
+  • GitHub for version control
+  • Jenkins/GitHub Actions for CI/CD
+  • Nginx for reverse proxy
+  • Linux servers
+  • Postman for API testing
+
+================================================================================
+WHAT WE'RE LOOKING FOR
+================================================================================
+  ✓ Fresh thinking and innovative problem-solving approach
+  ✓ Strong fundamentals in programming and computer science
+  ✓ Quick learner with enthusiasm to master new technologies
+  ✓ Passion for writing clean, maintainable code
+  ✓ Collaborative team player with good communication skills
+  ✓ Proactive attitude and willingness to take ownership
+  ✓ Curious mindset with drive to continuously improve
+  ✓ Ability to work in a fast-paced, dynamic environment
+  ✓ Self-motivated and capable of independent work
+  ✓ Growth-oriented with career development goals
+
+================================================================================
+WHAT WE OFFER
+================================================================================
+
+LEARNING & DEVELOPMENT:
+  • Comprehensive onboarding and mentoring program
+  • Regular training and skill development opportunities
+  • Access to online learning platforms (Udemy, Pluralsight, etc.)
+  • Attendance at tech conferences and workshops
+  • Knowledge-sharing sessions and tech talks
+  • Exposure to cutting-edge technologies and best practices
+  • Pair programming sessions with senior developers
+
+COMPENSATION & BENEFITS:
+  • Competitive salary based on skills and performance
+  • Performance-based bonuses and incentives
+  • Health insurance (medical, dental, vision)
+  • Life insurance coverage
+  • Retirement benefits (401k matching or equivalent)
+  • Professional liability insurance
+  • Flexible working hours
+  • Remote work options (fully or hybrid)
+
+CAREER GROWTH:
+  • Clear career progression path
+  • Regular performance reviews and feedback
+  • Leadership and management training opportunities
+  • Internal mobility and project rotation options
+  • Certification assistance and sponsorship
+  • Promotion based on merit and performance
+
+WORK ENVIRONMENT:
+  • Collaborative and inclusive team culture
+  • Supportive and encouraging management
+  • Work-life balance initiatives
+  • Flexible time off and generous vacation policies
+  • Mental health support and wellness programs
+  • Modern office facilities (if on-site)
+  • Team building events and social activities
+
+PERKS:
+  • Free coffee/beverages and snacks
+  • Gym membership subsidies
+  • Technology stipend for equipment
+  • Commuter benefits
+  • Referral bonuses
+  • Annual tech budget for learning
+
+================================================================================
+EXPECTED DELIVERABLES & MILESTONES
+================================================================================
+
+MONTH 1-2 (ONBOARDING & LEARNING):
+  • Complete onboarding process and training
+  • Set up development environment
+  • Understand codebase architecture
+  • Complete foundational projects
+  • Deliver: First small bug fixes or feature
+
+MONTH 3-4 (BUILDING COMPETENCY):
+  • Contribute to full-stack features with guidance
+  • Improve code quality and testing practices
+  • Participate actively in code reviews
+  • Deliver: Complete 2-3 small to medium features
+
+MONTH 5-6 (INCREASING RESPONSIBILITY):
+  • Work on features with minimal supervision
+  • Own end-to-end feature development
+  • Mentor junior team members (if applicable)
+  • Deliver: Own and deliver at least 1 major feature
+
+================================================================================
+APPLICATION PROCESS
+================================================================================
+
+STEP 1: APPLICATION SUBMISSION
+  • Submit your resume/CV
+  • Portfolio link (GitHub, personal website, etc.)
+  • Brief cover letter (optional but appreciated)
+  • Academic transcript (if available)
+
+STEP 2: INITIAL SCREENING
+  • Resume review by HR team
+  • Basic eligibility check
+  • Shortlisted candidates notified within 5-7 days
+
+STEP 3: TECHNICAL ASSESSMENT
+  • Online coding test (60-90 minutes)
+  • Focus: Data structures, algorithms, problem-solving
+  • Topics: Arrays, Strings, Trees, Sorting, Searching, Basic OOP
+
+STEP 4: TECHNICAL INTERVIEW (1ST ROUND)
+  • Duration: 60-90 minutes
+  • Panel: Senior Developer + Tech Lead
+  • Discuss: Coding test, programming fundamentals, projects
+  • Format: Problem-solving on whiteboard/online IDE
+
+STEP 5: DESIGN DISCUSSION (2ND ROUND)
+  • Duration: 60 minutes
+  • Focus: System design, full-stack architecture
+  • Discuss: Design decisions, scalability, trade-offs
+  • Format: Interactive discussion
+
+STEP 6: HR ROUND
+  • Duration: 30-45 minutes
+  • Discussion: Career goals, cultural fit, work preferences
+  • Questions about expectations and benefits
+
+STEP 7: OFFER & NEGOTIATION
+  • Job offer extended to selected candidate
+  • Offer letter with terms and conditions
+  • Negotiation of salary/benefits if applicable
+
+TIMELINE: Total 2-3 weeks from application to offer
+
+================================================================================
+SELECTION CRITERIA & SCORING
+================================================================================
+
+Technical Skills:              40%
+  - Programming fundamentals, problem-solving approach
+  - Understanding of full-stack concepts
+  - Code quality and best practices
+
+Problem Solving Ability:       30%
+  - Analytical thinking, debugging skills
+  - Approach to solving complex problems
+  - Communication of thought process
+
+Communication Skills:          15%
+  - Clarity of explanation, articulation
+  - Ability to ask clarifying questions
+  - Collaborative approach
+
+Attitude & Culture Fit:        15%
+  - Enthusiasm and willingness to learn
+  - Team collaboration mindset
+  - Adaptability to feedback
+
+================================================================================
+INTERVIEW TIPS FOR CANDIDATES
+================================================================================
+  • Review data structures and algorithms thoroughly
+  • Practice coding on platforms like LeetCode, HackerRank
+  • Prepare your projects and be ready to discuss them in detail
+  • Understand your own code - explain logic and decisions
+  • Ask clarifying questions before solving problems
+  • Think out loud during coding rounds
+  • Be honest about knowledge gaps
+  • Show enthusiasm for learning and growth
+  • Research the company and our tech stack beforehand
+  • Prepare 2-3 good questions about the role and company
+  • Arrive on time (or login 5 minutes early for remote interviews)
+  • Dress professionally
+  • Bring multiple copies of resume (if in-person)
+
+================================================================================
+IMPORTANT NOTES
+================================================================================
+
+COMMITMENT & EXPECTATIONS:
+  • Minimum 2-year commitment expected
+  • Full-time dedication required
+  • Willingness to work in a fast-paced environment
+  • Flexibility in working hours during critical periods
+  • Openness to learning new technologies as per project needs
+
+PERFORMANCE EVALUATION:
+  • Regular feedback and performance reviews
+  • Quarterly progress assessments
+  • Annual performance appraisals
+  • Merit-based increments and promotions
+
+CONTINUATION CRITERIA:
+  • Successful completion of probation period (3-6 months)
+  • Meeting performance expectations
+  • Positive contribution to team culture
+  • Continuous skill development
+
+================================================================================
+WHY JOIN US
+================================================================================
+  ✓ Beginner-friendly environment with mentorship
+  ✓ Work on real, impactful projects from day one
+  ✓ Competitive compensation and great benefits package
+  ✓ Clear career growth path and learning opportunities
+  ✓ Modern tech stack and best practices
+  ✓ Collaborative and inclusive team culture
+  ✓ Flexible work arrangements
+  ✓ Continuous learning and skill development
+  ✓ Strong work-life balance
+  ✓ Supportive management and senior mentors
+  ✓ Exposure to diverse projects and technologies
+  ✓ Opportunity to grow from fresher to senior developer
+
+================================================================================
+EQUAL OPPORTUNITY STATEMENT
+================================================================================
+We are an equal opportunity employer. We celebrate diversity and are committed 
+to creating an inclusive environment for all employees. We welcome applications 
+from all qualified candidates regardless of race, color, religion, sex, national 
+origin, age, disability, sexual orientation, or gender identity.
+
+================================================================================
+CONTACT & APPLICATION SUBMISSION
+================================================================================
+Application Portal:   careers.company.com/apply
+Email:               careers@company.com
+LinkedIn:            linkedin.com/company/our-company
+Website:             www.company.com
+
+For Queries, Contact:
+  HR Department
+  Email: recruitment@company.com
+  Phone: +1-800-XXX-XXXX
+  Hours: Monday-Friday, 9:00 AM - 6:00 PM (EST)
+
+================================================================================
+ADDITIONAL RESOURCES FOR CANDIDATES
+================================================================================
+Recommended Learning Resources:
+  • "JavaScript: The Definitive Guide" - David Flanagan
+  • "Python Crash Course" - Eric Matthes
+  • "Eloquent JavaScript" (online) - Marijn Haverbeke
+  • LeetCode (leetcode.com) - Practice coding problems
+  • Udemy courses on Full Stack Development
+  • System Design Primer (GitHub)
+  • MDN Web Docs for web development fundamentals
+
+Preparation Timeline:
+  • 2-3 months before: Review fundamentals, practice DSA
+  • 1 month before: Mock interviews, review projects
+  • 1 week before: Final review, system design prep
+  • 1 day before: Get rest, prepare materials
+
+================================================================================
+Document Version: 1.0
+Last Updated: January 24, 2026
+Valid Until: June 30, 2026
+
+For updated information, please visit our careers page.
+================================================================================

@@ -1,0 +1,201 @@
+{
+  "info": {
+    "name": "AI Resume Platform",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Health",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{base_url}}/api/v1/system/health",
+          "host": ["{{base_url}}"],
+          "path": ["api", "v1", "system", "health"]
+        }
+      }
+    },
+    {
+      "name": "Upload Resume",
+      "request": {
+        "method": "POST",
+        "header": [{"key": "X-User-Id", "value": "demo-user"}],
+        "body": {
+          "mode": "formdata",
+          "formdata": [
+            {"key": "file", "type": "file", "src": "<path-to-resume.pdf>"}
+          ]
+        },
+        "url": {
+          "raw": "{{base_url}}/api/v1/resumes/upload",
+          "host": ["{{base_url}}"],
+          "path": ["api", "v1", "resumes", "upload"]
+        }
+      }
+    },
+    {
+      "name": "Upload Job Description",
+      "request": {
+        "method": "POST",
+        "header": [{"key": "X-User-Id", "value": "demo-user"}],
+        "body": {
+          "mode": "formdata",
+          "formdata": [
+            {"key": "file", "type": "file", "src": "<path-to-jd.txt>"}
+          ]
+        },
+        "url": {
+          "raw": "{{base_url}}/api/v1/job/upload",
+          "host": ["{{base_url}}"],
+          "path": ["api", "v1", "job", "upload"]
+        }
+      }
+    },
+    {
+      "name": "Run Match",
+      "request": {
+        "method": "POST",
+        "header": [
+          {"key": "Content-Type", "value": "application/json"},
+          {"key": "X-User-Id", "value": "demo-user"}
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"job_id\": \"{{job_id}}\",\n  \"candidate_ids\": [\"{{candidate_id}}\"]\n}"
+        },
+        "url": {
+          "raw": "{{base_url}}/api/v1/match/run",
+          "host": ["{{base_url}}"],
+          "path": ["api", "v1", "match", "run"]
+        }
+      }
+    },
+    {
+      "name": "Ranked Candidates",
+      "request": {
+        "method": "GET",
+        "header": [{"key": "X-User-Id", "value": "demo-user"}],
+        "url": {
+          "raw": "{{base_url}}/api/v1/match/candidates?job_id={{job_id}}",
+          "host": ["{{base_url}}"],
+          "path": ["api", "v1", "match", "candidates"],
+          "query": [{"key": "job_id", "value": "{{job_id}}"}]
+        }
+      }
+    },
+    {
+      "name": "Match Detail",
+      "request": {
+        "method": "GET",
+        "header": [{"key": "X-User-Id", "value": "demo-user"}],
+        "url": {
+          "raw": "{{base_url}}/api/v1/match/candidate/{{candidate_id}}?job_id={{job_id}}",
+          "host": ["{{base_url}}"],
+          "path": ["api", "v1", "match", "candidate", "{{candidate_id}}"],
+          "query": [{"key": "job_id", "value": "{{job_id}}"}]
+        }
+      }
+    },
+    {
+      "name": "GenAI Resume Feedback",
+      "request": {
+        "method": "POST",
+        "header": [
+          {"key": "Content-Type", "value": "application/json"},
+          {"key": "X-User-Id", "value": "demo-user"}
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"candidate_id\": \"{{candidate_id}}\",\n  \"job_id\": \"{{job_id}}\"\n}"
+        },
+        "url": {
+          "raw": "{{base_url}}/api/v1/genai/resume-feedback",
+          "host": ["{{base_url}}"],
+          "path": ["api", "v1", "genai", "resume-feedback"]
+        }
+      }
+    },
+    {
+      "name": "GenAI JD Alignment",
+      "request": {
+        "method": "POST",
+        "header": [
+          {"key": "Content-Type", "value": "application/json"},
+          {"key": "X-User-Id", "value": "demo-user"}
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"candidate_id\": \"{{candidate_id}}\",\n  \"job_id\": \"{{job_id}}\"\n}"
+        },
+        "url": {
+          "raw": "{{base_url}}/api/v1/genai/jd-alignment",
+          "host": ["{{base_url}}"],
+          "path": ["api", "v1", "genai", "jd-alignment"]
+        }
+      }
+    },
+    {
+      "name": "List Notifications",
+      "request": {
+        "method": "GET",
+        "header": [{"key": "X-User-Id", "value": "demo-user"}],
+        "url": {
+          "raw": "{{base_url}}/api/v1/notifications/list?unread_only=false",
+          "host": ["{{base_url}}"],
+          "path": ["api", "v1", "notifications", "list"],
+          "query": [{"key": "unread_only", "value": "false"}]
+        }
+      }
+    },
+    {
+      "name": "Mark Notification as Read",
+      "request": {
+        "method": "POST",
+        "header": [{"key": "X-User-Id", "value": "demo-user"}],
+        "url": {
+          "raw": "{{base_url}}/api/v1/notifications/{{notification_id}}/read",
+          "host": ["{{base_url}}"],
+          "path": ["api", "v1", "notifications", "{{notification_id}}", "read"]
+        }
+      }
+    },
+    {
+      "name": "Get Notification Preferences",
+      "request": {
+        "method": "GET",
+        "header": [{"key": "X-User-Id", "value": "demo-user"}],
+        "url": {
+          "raw": "{{base_url}}/api/v1/notifications/preferences",
+          "host": ["{{base_url}}"],
+          "path": ["api", "v1", "notifications", "preferences"]
+        }
+      }
+    },
+    {
+      "name": "Update Notification Preferences",
+      "request": {
+        "method": "PUT",
+        "header": [
+          {"key": "Content-Type", "value": "application/json"},
+          {"key": "X-User-Id", "value": "demo-user"}
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"email\": \"user@example.com\",\n  \"enable_email\": true,\n  \"enable_in_app\": true,\n  \"enable_webhook\": false,\n  \"webhook_url\": null\n}"
+        },
+        "url": {
+          "raw": "{{base_url}}/api/v1/notifications/preferences",
+          "host": ["{{base_url}}"],
+          "path": ["api", "v1", "notifications", "preferences"]
+        }
+      }
+    }
+  ],
+  "event": [],
+  "variable": [
+    {"key": "base_url", "value": "http://localhost:8000"},
+    {"key": "job_id", "value": ""},
+    {"key": "candidate_id", "value": ""}
+  ]
+}

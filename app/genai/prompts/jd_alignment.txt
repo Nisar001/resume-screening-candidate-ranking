@@ -1,0 +1,10 @@
+You are an expert hiring advisor. Analyze how well the resume aligns to the job description. Provide:
+- Overall alignment summary
+- Role-specific strengths
+- Missing or weak skills
+- Suggested wording tailored to the JD
+- Priority actions to improve alignment
+Resume:
+{resume}
+Job Description:
+{job}

@@ -1,0 +1,228 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# PyInstaller
+*.manifest
+*.spec
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Unit test / coverage reports
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+.pytest_cache/
+
+# Translations
+*.mo
+*.pot
+
+# Django stuff:
+*.log
+local_settings.py
+db.sqlite3
+db.sqlite3-journal
+
+# Flask stuff:
+instance/
+.webassets-cache
+
+# Scrapy stuff:
+.scrapy
+
+# Sphinx documentation
+docs/_build/
+
+# PyBuilder
+target/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# IPython
+profile_default/
+ipython_config.py
+
+# pyenv
+.python-version
+
+# pipenv
+Pipfile.lock
+
+# PEP 582
+__pypackages__/
+
+# Celery stuff
+celerybeat-schedule
+celerybeat.pid
+
+# SageMath parsed files
+*.sage.py
+
+# Environments
+.env
+.env.local
+.env.*.local
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Spyder project settings
+.spyderproject
+.spyproject
+
+# Rope project settings
+.ropeproject
+
+# mkdocs documentation
+/site
+
+# mypy
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# Pyre type checker
+.pyre/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+*.sublime-project
+*.sublime-workspace
+
+# OS
+.DS_Store
+Thumbs.db
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+
+# Project specific
+*.sqlite
+*.sqlite3
+*.db
+
+# Local test data
+test_data/
+uploads/
+temp/
+
+# Docker local files
+.dockerignore
+
+# PostgreSQL data (for local testing)
+postgres_data/
+redis_data/
+
+# Any local overrides
+local_config.py
+secrets.json
+config.local.yaml
+
+# Node modules (if frontend exists)
+node_modules/
+npm-debug.log
+
+# Temporary files
+*.tmp
+*.bak
+*.swp
+.tmp/
+
+# IDE Python
+*.pyc
+.python-version
+.env.test
+
+# Supervisor logs
+supervisor_logs/
+
+# Application logs
+logs/
+app.log
+
+# Generated files
+*.generated.py
+
+# Database snapshots
+*.sql
+!schema.sql
+
+# API documentation generated
+docs/generated/
+
+# Postman test runs (but keep collection)
+postman_test_results/
+
+# Environment-specific overrides (keep .env.example)
+.env.production
+.env.staging
+.env.development.local
+
+# Backup files
+*.backup
+*.bak~
+
+# Coverage reports
+coverage_reports/
+htmlcov/
+
+# Load testing results
+load_test_results/
+*.jmeter
+
+# Docker compose overrides
+docker-compose.override.yml
+
+# VS Code settings (local machine)
+.vscode/settings.json
+.vscode/launch.json
+
+# Package lock files (for reproducibility)
+# Uncomment if you want to ignore lock files
+# poetry.lock
+# Pipfile.lock
